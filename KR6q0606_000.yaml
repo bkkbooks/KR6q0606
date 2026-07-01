@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6q0606/l/v1/juan/0
+seq: 0
+front:
+  text: 明道正覺䒢溪森禪師語録目録幾八卷上上堂小參上卷中小參下示衆普說拈頌法語卷下機緣垂問書問讚偈佛事雜著塔銘附
+  hash: sha256:1858890c664ae85620d66bf30a11f1b96bfbbc141572e57e4f534063e0c4006a
+  markers:
+  - {type: 其他, offset: 0, content: 目錄, id: KR6q0606_L_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 明道正覺森禪師語錄
+  edition:
+    short: l
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/L/L155/L155n1642.xml
+    old_id: L155n1642
+hash: sha256:0e64e5ab8b39274f4fdd758a81276fdc5f2918ecf49ae78ce6fc9029e3056c48
